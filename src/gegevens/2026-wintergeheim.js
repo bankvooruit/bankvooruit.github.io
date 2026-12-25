@@ -127,7 +127,7 @@ export const voorstellingen = {
       gebouw: "Zaal De Vloeikens",
       adres: "Vloeikensstraat 18, 2235 Hulshout",
     },
-    goede_doelen: ["dww"], // verwijs naar de "keys" van de goede doelen
+    goede_doelen: ["kkf"], // verwijs naar de "keys" van de goede doelen
     reservatie_link:
       "https://be.ticketgang.eu/orgFrameSaleNew.php?org=5335&event=184198#",
     // extra: "Deze voorstelling is een try-out",
@@ -137,12 +137,12 @@ export const voorstellingen = {
 };
 
 export const goede_doelen = {
-  dww: {
-    naam: "De Warmste Week",
+  kkf: {
+    naam: "Kinderkankerfonds",
     omschrijving:
-      'De Warmste Week is een jaarlijkse solidariteitsactie, georganiseerd door VRT, die telkens plaatsvindt in de week voor Kerstmis. Het thema van 2026 is "Een warme thuis voor iedereen."',
-    website: "https://www.vrt.be/nl/de-warmste-week",
-    foto: "dww.jpg",
+      "In ons land krijgen jaarlijks 400 kinderen kanker. Dat zijn 400 gezinnen van wie het leven onherroepelijk verandert. De vele behandelingen, de onzekerheid en de angst hebben een grote impact. Al sinds 1988 biedt vzw Kinderkankerfonds hen de nodige extra ondersteuning om de behandelingen te kunnen volhouden.",
+    website: "https://kinderkankerfonds.be/",
+    foto: "kinderkankerfonds.svg",
     voorstellingen: ["Hulshout"], // verwijs naar de "keys" van de voorstellingen
   },
   emiliusHoeve: {
