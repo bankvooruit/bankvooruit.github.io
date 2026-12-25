@@ -18,7 +18,7 @@ export default function GoedDoel({ goedDoel, voorstellingId }) {
       {goedDoel.website && <Link href={goedDoel.website}>Meer weten</Link>}
 
       {goedDoel.foto && (
-        <div className="mt-8 mb-4 px-16">
+        <div className="mt-8 mb-4 px-8">
           <Link href={goedDoel.website}>
             <img
               src={`/afbeeldingen/${voorstellingId}/goede-doelen/${goedDoel.foto}`}
